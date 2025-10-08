@@ -11,10 +11,9 @@ const Footer = () => {
               src="/public/assets/logo.png"
               className="w-[30px] h-[25px]"
               alt=""
-              srcset=""
             />
-            <NavLink to="/" className="font-semibold text-xl">
-              <a className="text-[#632EE3]">HERO.IO</a>
+            <NavLink to="/" className="font-semibold text-xl text-[#632EE3]">
+              HERO.IO
             </NavLink>
           </div>
         </nav>

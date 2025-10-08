@@ -30,14 +30,14 @@ const Header = () => {
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
             <NavLink to="/" className="font-semibold">
-              <a>Home</a>
+              Home
             </NavLink>
 
             <NavLink to="/Apps" className="font-semibold">
-              <a>Apps</a>
+              Apps
             </NavLink>
             <NavLink to="/Installation" className="font-semibold">
-              <a>Installation</a>
+              Installation
             </NavLink>
           </ul>
         </div>
@@ -46,24 +46,23 @@ const Header = () => {
             src="/public/assets/logo.png"
             className="w-[30px] h-[25px]"
             alt=""
-            srcset=""
           />
-          <NavLink to="/" className="font-semibold text-xl">
-            <a className="text-[#632EE3]">HERO.IO</a>
+          <NavLink to="/" className="font-semibold text-xl text-[#632EE3]">
+            HERO.IO
           </NavLink>
         </div>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
           <NavLink to="/" className="ml-1.5 font-semibold">
-            <a>Home</a>
+            Home
           </NavLink>
 
           <NavLink to="/Apps" className="ml-4.5 font-semibold">
-            <a>Apps</a>
+            Apps
           </NavLink>
           <NavLink to="/Installation" className="ml-4.5 font-semibold">
-            <a>Installation</a>
+            Installation
           </NavLink>
         </ul>
       </div>

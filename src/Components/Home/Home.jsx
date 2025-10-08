@@ -2,8 +2,12 @@ import React from "react";
 import { BiLogoPlayStore } from "react-icons/bi";
 import { FaAppStoreIos } from "react-icons/fa";
 import { NavLink } from "react-router";
+import useProducts from "../../Hook/useProducts";
+import Product from "../Product/Product";
 
 const Home = () => {
+  const { products } = useProducts();
+  const featuredProducts = products.slice(0, 8);
   return (
     <div className="bg-[#efeeee]">
       <div className="max-w-screen-xl mx-auto w-full pt-4 md:pt-8 lg:pt-12 flex flex-col justify-center items-center text-center">
@@ -75,6 +79,20 @@ const Home = () => {
             Explore All Trending Apps on the Market developed by us
           </p>
         </div>
+
+        <div className="max-w-screen-xl mx-auto w-full grid grid-cols-4 gap-4 mt-10">
+          {featuredProducts.map((product) => (
+            <Product key={product.id} product={product} />
+          ))}
+        </div>
+      </div>
+      <div className="flex justify-center items-center py-7">
+        <NavLink
+          to="/Apps"
+          className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-[white] p-4"
+        >
+          Show All
+        </NavLink>
       </div>
     </div>
   );

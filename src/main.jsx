@@ -8,11 +8,13 @@ import MainLayout from "./Components/Layout/MainLayout.jsx";
 import Home from "./Components/Home/Home.jsx";
 import Apps from "./Components/Apps/Apps.jsx";
 import Installation from "./Components/Installation/Installation.jsx";
+import CardDetails from "./Components/CardDetails/CardDetails.jsx";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayout />,
+    hydrateFallbackElement: <p>Loading....</p>,
     children: [
       {
         index: true,
@@ -23,8 +25,12 @@ const router = createBrowserRouter([
         element: <Apps />,
       },
       {
-        path: "/installation",
+        path: "/Installation",
         element: <Installation />,
+      },
+      {
+        path: "/CardDetails",
+        element: <CardDetails />,
       },
     ],
   },
