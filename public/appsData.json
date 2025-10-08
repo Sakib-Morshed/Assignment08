@@ -1,0 +1,290 @@
+[
+  {
+    "image": "https://picsum.photos/seed/game17/150",
+    "title": "Galactic Conquest",
+    "companyName": "Star Command Studios",
+    "id": 17,
+    "description": "An epic 4X space strategy game. Build your empire and conquer the galaxy.",
+    "size": 350,
+    "reviews": 150000,
+    "ratingAvg": 4.6,
+    "downloads": 15000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 47000 },
+      { "name": "5 star", "count": 90000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game18/150",
+    "title": "Neon Racer 3D",
+    "companyName": "CyberDrive Games",
+    "id": 18,
+    "description": "Fast-paced arcade racing with cyberpunk aesthetics and stunning tracks.",
+    "size": 180,
+    "reviews": 45000,
+    "ratingAvg": 4.4,
+    "downloads": 4800000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 23500 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game19/150",
+    "title": "Dungeon Delve RPG",
+    "companyName": "Fantasy Quest Dev",
+    "id": 19,
+    "description": "A classic turn-based fantasy RPG with deep lore and crafting mechanics.",
+    "size": 850,
+    "reviews": 80000,
+    "ratingAvg": 4.8,
+    "downloads": 7200000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 56000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game20/150",
+    "title": "Block Builder World",
+    "companyName": "Crafting Innovations",
+    "id": 20,
+    "description": "Infinite sandbox creativity. Build, mine, and explore vast procedurally generated worlds.",
+    "size": 90,
+    "reviews": 250000,
+    "ratingAvg": 4.5,
+    "downloads": 55000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 17000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 140000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game21/150",
+    "title": "Zombie Swarm Defense",
+    "companyName": "Apocalypse Games Co.",
+    "id": 21,
+    "description": "Defend your fortress against endless waves of the undead in this tower defense game.",
+    "size": 220,
+    "reviews": 60000,
+    "ratingAvg": 4.2,
+    "downloads": 9500000,
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 4500 },
+      { "name": "3 star", "count": 9000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 23500 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game22/150",
+    "title": "Mythic Match 3",
+    "companyName": "Puzzle Magic Inc.",
+    "id": 22,
+    "description": "A magical match-three puzzle adventure with hundreds of unique levels.",
+    "size": 65,
+    "reviews": 95000,
+    "ratingAvg": 4.7,
+    "downloads": 11000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 65000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game23/150",
+    "title": "Aether Battlegrounds",
+    "companyName": "Phoenix Games",
+    "id": 23,
+    "description": "A high-stakes multiplayer battle royale with unique aerial combat mechanics.",
+    "size": 780,
+    "reviews": 210000,
+    "ratingAvg": 4.5,
+    "downloads": 45000000,
+    "ratings": [
+      { "name": "1 star", "count": 6000 },
+      { "name": "2 star", "count": 9000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 70000 },
+      { "name": "5 star", "count": 110000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game24/150",
+    "title": "Pocket Farm Tycoon",
+    "companyName": "Green Valley Dev",
+    "id": 24,
+    "description": "Build, manage, and expand your dream farm empire from your pocket.",
+    "size": 120,
+    "reviews": 85000,
+    "ratingAvg": 4.7,
+    "downloads": 9800000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 54000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game25/150",
+    "title": "Ninja Shadow Dash",
+    "companyName": "Arcade Sprint Labs",
+    "id": 25,
+    "description": "A fast-paced, endless runner game with challenging obstacles and power-ups.",
+    "size": 80,
+    "reviews": 450000,
+    "ratingAvg": 4.1,
+    "downloads": 95000000,
+    "ratings": [
+      { "name": "1 star", "count": 25000 },
+      { "name": "2 star", "count": 35000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 140000 },
+      { "name": "5 star", "count": 145000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game26/150",
+    "title": "Eternal Chess Online",
+    "companyName": "Strategy Masters",
+    "id": 26,
+    "description": "Play classic and custom chess variations against global opponents in real-time.",
+    "size": 55,
+    "reviews": 12000,
+    "ratingAvg": 4.9,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 8000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game27/150",
+    "title": "Pirate King's Quest",
+    "companyName": "Ocean Dev Group",
+    "id": 27,
+    "description": "Open-world naval RPG. Command your ship, hunt for treasure, and battle rivals.",
+    "size": 1.2,
+    "reviews": 65000,
+    "ratingAvg": 4.3,
+    "downloads": 6000000,
+    "ratings": [
+      { "name": "1 star", "count": 2500 },
+      { "name": "2 star", "count": 4000 },
+      { "name": "3 star", "count": 8500 },
+      { "name": "4 star", "count": 22000 },
+      { "name": "5 star", "count": 28000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game28/150",
+    "title": "Galaxy Shooter Pro",
+    "companyName": "Space Force Inc.",
+    "id": 28,
+    "description": "Intense arcade space shooter with retro graphics and modern controls.",
+    "size": 150,
+    "reviews": 35000,
+    "ratingAvg": 4.6,
+    "downloads": 3200000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 19000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game29/150",
+    "title": "Medieval Siege TD",
+    "companyName": "Tower Defense Hub",
+    "id": 29,
+    "description": "A challenging tower defense game set in a fantasy medieval kingdom.",
+    "size": 250,
+    "reviews": 90000,
+    "ratingAvg": 4.8,
+    "downloads": 18000000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 28000 },
+      { "name": "5 star", "count": 60000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game30/150",
+    "title": "Zoo Builder 3D",
+    "companyName": "Animal World Games",
+    "id": 30,
+    "description": "Design and manage your own wildlife sanctuary and attract rare animals.",
+    "size": 420,
+    "reviews": 55000,
+    "ratingAvg": 4.4,
+    "downloads": 7500000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 27000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game31/150",
+    "title": "Card Clash Legends",
+    "companyName": "Digital Deck Studio",
+    "id": 31,
+    "description": "A collectible card game with complex strategy and a massive online community.",
+    "size": 310,
+    "reviews": 110000,
+    "ratingAvg": 4.2,
+    "downloads": 12000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 45000 },
+      { "name": "5 star", "count": 38000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/game32/150",
+    "title": "Snowboard Pro X",
+    "companyName": "Extreme Sports Dev",
+    "id": 32,
+    "description": "A realistic snowboarding simulation with mountain challenges and trick combos.",
+    "size": 600,
+    "reviews": 40000,
+    "ratingAvg": 4.9,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 9500 },
+      { "name": "5 star", "count": 30000 }
+    ]
+  }
+]
