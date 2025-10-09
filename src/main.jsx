@@ -29,7 +29,7 @@ const router = createBrowserRouter([
         element: <Installation />,
       },
       {
-        path: "/CardDetails",
+        path: "/CardDetails/:id",
         element: <CardDetails />,
       },
     ],

@@ -1,13 +1,13 @@
 import React from "react";
 import { MdOutlineFileDownload } from "react-icons/md";
 import { FaStar } from "react-icons/fa6";
-import { NavLink } from "react-router";
+import { Link } from "react-router";
 
 const Product = ({ product }) => {
   console.log(product);
-  const { image, title, downloads, ratingAvg } = product;
+  const { image, title, downloads, ratingAvg, id } = product;
   return (
-    <NavLink to="/CardDetails" className="card bg-base-100 w-68 shadow-sm">
+    <Link to={`/CardDetails/${id}`} className="card bg-base-100 w-68 shadow-sm">
       <figure className="p-5">
         <img src={image} alt="Shoes" className="rounded-xl w-full h-[230px] " />
       </figure>
@@ -28,7 +28,7 @@ const Product = ({ product }) => {
           </span>
         </div>
       </div>
-    </NavLink>
+    </Link>
   );
 };
 
