@@ -9,11 +9,14 @@ import Home from "./Components/Home/Home.jsx";
 import Apps from "./Components/Apps/Apps.jsx";
 import Installation from "./Components/Installation/Installation.jsx";
 import CardDetails from "./Components/CardDetails/CardDetails.jsx";
+import ErrorPage from "./Components/Error/ErrorPage.jsx";
+import ErrorApps from "./Components/Error/ErrorAppsPage.jsx";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayout />,
+    errorElement: <ErrorPage />,
     hydrateFallbackElement: <p>Loading....</p>,
     children: [
       {
@@ -21,8 +24,14 @@ const router = createBrowserRouter([
         element: <Home />,
       },
       {
-        path: "/Apps",
+        path: "Apps",
         element: <Apps />,
+        children: [
+          {
+            path: "*",
+            element: <ErrorApps />,
+          },
+        ],
       },
       {
         path: "/Installation",

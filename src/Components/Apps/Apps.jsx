@@ -1,10 +1,21 @@
 import React, { useState } from "react";
 import useProducts from "../../Hook/useProducts";
 import Product from "../Product/Product";
+import { Outlet, useLocation } from "react-router";
+import ErrorApps from "../Error/ErrorAppsPage";
 
 const Apps = () => {
   const { products } = useProducts();
   const [search, setSearch] = useState("");
+
+  const location = useLocation();
+
+  const invalidAppsPath =
+    location.pathname !== "/Apps" && location.pathname.startsWith("/Apps/");
+  if (invalidAppsPath) {
+    return <ErrorApps />;
+  }
+
   const item = search.trim().toLocaleLowerCase();
   const searchProducts = item
     ? products.filter((product) =>
@@ -60,6 +71,7 @@ const Apps = () => {
           ))
         )}
       </div>
+      <Outlet />
     </div>
   );
 };
