@@ -42,7 +42,7 @@ const Home = () => {
         </div>
         <div>
           <img
-            src="/public/assets/hero.png"
+            src="/assets/hero.png"
             className="mt-6 h-[200px]  md:h-[300px]"
             alt=""
           />
