@@ -1,9 +1,10 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { useParams } from "react-router";
 import useProducts from "../../Hook/useProducts";
 import { MdOutlineFileDownload } from "react-icons/md";
 import { FaStar } from "react-icons/fa6";
 import { TbFileLike } from "react-icons/tb";
+import { toast } from "react-toastify";
 import {
   BarChart,
   Bar,
@@ -13,13 +14,19 @@ import {
   Tooltip,
   ResponsiveContainer,
 } from "recharts";
-import { updateList } from "../../Utils/localStorage";
+import { loadWishlist, updateList } from "../../Utils/localStorage";
 
 const CardDetails = () => {
   const { id } = useParams();
   const { products, loading } = useProducts();
   const product = products.find((p) => String(p.id) === id);
-  console.log(product);
+  const [isInstalled, setIsInstalled] = useState(false);
+
+  useEffect(() => {
+    const wishlist = loadWishlist();
+    const exists = wishlist.some((p) => String(p.id) === id);
+    setIsInstalled(exists);
+  }, [id]);
   if (loading) return <p>Loading...</p>;
   const {
     title,
@@ -31,7 +38,12 @@ const CardDetails = () => {
     ratings,
     description,
   } = product;
-  console.log(ratings);
+
+  const handleInstall = () => {
+    toast("Successfully Installed");
+    updateList(product);
+    setIsInstalled(true);
+  };
   return (
     <div className="bg-[#efeeee] min-h-screen">
       <div className="flex gap-12 max-w-screen-xl mx-auto pt-10 pb-10 border-b border-b-amber-700">
@@ -71,10 +83,11 @@ const CardDetails = () => {
           </div>
           <div>
             <button
-              onClick={updateList(product)}
+              onClick={handleInstall}
+              disabled={isInstalled}
               className="text-white text-[20px] font-semibold bg-[#00D390] p-3 rounded-sm cursor-pointer"
             >
-              Install Now (291 MB)
+              {isInstalled ? "Installed" : "Install Now (291MB)"}
             </button>
           </div>
         </div>
